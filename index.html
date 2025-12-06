@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Science Exam Questions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .category {
+            margin-bottom: 40px;
+            animation: fadeIn 0.6s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .category-title {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .category-icon {
+            font-size: 1.2em;
+        }
+
+        .questions-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .question-item {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .question-item:hover {
+            background: #e9ecef;
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .question-text {
+            color: #333;
+            font-size: 1.05em;
+            line-height: 1.6;
+        }
+
+        .frequency {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+
+        .footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #dee2e6;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Data Science Exam Questions</h1>
+            <p>Previous Year Questions with Frequency</p>
+        </div>
+
+        <div class="content">
+            <div class="category">
+                <div class="category-title">
+                    <span class="category-icon">🔄</span>
+                    Data Science Concepts & Process
+                </div>
+                <ul class="questions-list">
+                    <li class="question-item">
+                        <span class="question-text">What is Data Science Pipeline?</span>
+                        <span class="frequency">× 2</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">Explain applications of Data Science.</span>
+                        <span class="frequency">× 3</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">Explain Data Science and AI.</span>
+                        <span class="frequency">× 1</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">What is Wrangling of Data?</span>
+                        <span class="frequency">× 2</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">Explain Exploring Data Analysis (EDA).</span>
+                        <span class="frequency">× 3</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="category">
+                <div class="category-title">
+                    <span class="category-icon">🐍</span>
+                    Python Programming & Libraries
+                </div>
+                <ul class="questions-list">
+                    <li class="question-item">
+                        <span class="question-text">Explain Arithmetic operators with example.</span>
+                        <span class="frequency">× 3</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">What are all dictionary methods?</span>
+                        <span class="frequency">× 1</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">Explain string methods.</span>
+                        <span class="frequency">× 2</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">Explain Python List Methods.</span>
+                        <span class="frequency">× 2</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">Write a note on Scikit-learn.</span>
+                        <span class="frequency">× 2</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="category">
+                <div class="category-title">
+                    <span class="category-icon">📈</span>
+                    Data Visualization
+                </div>
+                <ul class="questions-list">
+                    <li class="question-item">
+                        <span class="question-text">What Is Data Visualization? Explain Various Types Of Plots.</span>
+                        <span class="frequency">× 3</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">Explain all Python libraries you have used for visualization.</span>
+                        <span class="frequency">× 3</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">What is Matplotlib? Explain box and pie plot.</span>
+                        <span class="frequency">× 2</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">What is a scatter plot? Explain with example.</span>
+                        <span class="frequency">× 1</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">Explain Histogram with example.</span>
+                        <span class="frequency">× 1</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="category">
+                <div class="category-title">
+                    <span class="category-icon">📊</span>
+                    Statistics & Math for Data Science
+                </div>
+                <ul class="questions-list">
+                    <li class="question-item">
+                        <span class="question-text">What is coefficient of correlation? How to find it with example?</span>
+                        <span class="frequency">× 2</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">Explain Measuring central tendency, Measuring variance.</span>
+                        <span class="frequency">× 2</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">What is categorical data? Also explain counting on frequency.</span>
+                        <span class="frequency">× 2</span>
+                    </li>
+                    <li class="question-item">
+                        <span class="question-text">How to create contingency table? Explain it with example.</span>
+                        <span class="frequency">× 1</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p></p>Frequency indicates how often questions appear | Made with ❤️ Rohan</p>
+        </div>
+    </div>
+
+    <script>
+        // Add smooth scrolling and interactive effects
+        document.querySelectorAll('.question-item').forEach((item, index) => {
+            item.style.animationDelay = `${index * 0.05}s`;
+        });
+
+        // Add click to highlight functionality
+        document.querySelectorAll('.question-item').forEach(item => {
+            item.addEventListener('click', function() {
+                this.style.background = '#d4e1ff';
+                setTimeout(() => {
+                    this.style.background = '#f8f9fa';
+                }, 1000);
+            });
+        });
+    </script>
+</body>
+</html>
